@@ -1,6 +1,29 @@
-# Crosscheck-Prediction-of-mental-health-changes-in-people-with-schizophrenia
-# Abstract
-For effective intervention, it is essential to identify changes in mental health in patients with serious mental illness early on.
-CrossCheck sets the groundwork for early intervention and relapse prediction in people with schizophrenia by serving as a first step towards the passive monitoring of mental health markers. In this paper, we report preliminary findings from a randomized control experiment that is currently collecting passive smartphone sensor data from 21 recently released schizophrenia outpatients over a 2-8.5-month period. Wang et al., 2016. The data collection is done by cornell university. Patients with schizophrenia-spectrum illnesses were given a smartphone with the monitoring system pre-installed and a 12-month unlimited data subscription. The device was to be carried by the participants, and they were to fill out quick self-reports many times a week. Automatic data collection was done on multi-modal behavioral sensing (physical activity, geographical activity, speech frequency and length), as well as device use data (phone and text activity, app use). According to our findings, self-reported markers of mental health in schizophrenia and automatically tracked behaviors linked to sleep, mobility, conversations, and smartphone use are statistically significantly correlated. In the proposed system we have achieved the accuracy of 85% in predicting the EMA (Ecological Momentary Assessments) score. 
+# CrossCheck Data
 
-Keywords: 	Crosscheck; Intervention; Schizophrenia; Smartphone sensor data; Self-reports; Tracking Behavioral sensing.
+This folder contains data from the CrossCheck study. The CrossCheck study was a year long study to find digital indicators of relapse for individuals who have Schizophrenia Spectrum Disorders (SSDs). This version of the data is de-identified, contains only the smartphone arm of the study, and has been approved for public use.
+
+## Papers
+
+To find out more about the CrossCheck app and study, you might find these papers helpful:
+
+* [CrossCheck EMA prediction](http://dl.acm.org/citation.cfm?doid=2971648.2971740)
+* [Overview of the CrossCheck study](https://pubmed.ncbi.nlm.nih.gov/28368138/)
+* [CrossCheck BPRS prediction](http://doi.acm.org/10.1145/3130976)
+  * Note, the BPRS data is not available for public use at this time. This may change throughout the semester.
+* [CrossCheck anomaly detection](https://mhealth.jmir.org/2020/8/e19962/)
+* [Using CrossCheck for identifying indicators of persecutory ideation](https://www.sciencedirect.com/science/article/abs/pii/S0022395619300238)
+* [Using CrossCheck to analyze the relationships between smartphone social behavior and relapse in schizophrenia](https://pubmed.ncbi.nlm.nih.gov/30940400/)
+
+## Overview of Files
+
+There are three files in this directory, that may be of use to you:
+
+* Eureka Data Dictionary Daily and Hourly v1 08212020.xlsx: Gives an overview of the columns found within both the daily/hourly data files
+* CrossCheck\_Daily\_Data.csv: Daily behavioral features
+* CrossCheck\_Hourly\_Data\_v1\_08212020.csv.gz: Hourly behavioral features
+
+
+Last update 09/17/2020
+
+
+
